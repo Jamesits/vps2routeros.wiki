@@ -6,8 +6,8 @@ Compatible:
 * ~~DevCapsule~~
 * DigitalOcean
 * Tencent Cloud（腾讯云）
-* Vultr
-* Yunduo.io（云朵.io）
+* Vultr (See https://github.com/Jamesits/vps2routeros/issues/4#issue-963264256 )
+* ~~Yunduo.io（云朵.io）~~
 
 Incompatible:
 
